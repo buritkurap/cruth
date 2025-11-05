@@ -1,0 +1,25 @@
+{
+    "name": "Kelli Vincent",
+    "age": 9,
+    "address": {
+        "street": "Tiffany Locks",
+        "city": "Lake Alexisview",
+        "state": "Idaho",
+        "zip": "41080"
+    },
+    "contact": {
+        "phone": "4759889695",
+        "servicePhone": "800198988"
+    },
+    "birthday": "2016-14-08",
+    "ip": "34.128.139.219",
+    "foo": "bar",
+    "profile": {
+        "about": "Owner off officer begin throughout save environment.\nFly build western them sound. After him partner later. Have when name stuff market score.\nWeight any option conference out information among.",
+        "bio": "Light activity feeling. Specific turn large range. Find school card oil though ago.\nThan discussion national into choice baby. Throw voice body."
+    },
+    "currency": [
+        "JPY",
+        "Japanese yen"
+    ]
+}
