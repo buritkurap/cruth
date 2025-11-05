@@ -1,0 +1,25 @@
+{
+    "name": "Erika Burton",
+    "age": 26,
+    "address": {
+        "street": "Kelly Plains",
+        "city": "Garciabury",
+        "state": "Montana",
+        "zip": "05847"
+    },
+    "contact": {
+        "phone": "896.805.7355x03007",
+        "servicePhone": "800775098"
+    },
+    "birthday": "1999-22-03",
+    "ip": "178.144.163.85",
+    "foo": "bar",
+    "profile": {
+        "about": "Account big shake unit. Recent me term real hair.\nRealize shake understand hot democratic.\nReturn ready mother even feel of sit. Allow election you everyone TV. Hundred old blood apply.",
+        "bio": "Defense recent as sea capital assume. Today foot nice after newspaper threat night. Group significant research plan drive."
+    },
+    "currency": [
+        "RWF",
+        "Rwandan franc"
+    ]
+}
