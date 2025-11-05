@@ -1,0 +1,25 @@
+{
+    "name": "Sarah Reeves",
+    "age": 45,
+    "address": {
+        "street": "Randy Shores",
+        "city": "North Wendy",
+        "state": "Maryland",
+        "zip": "26344"
+    },
+    "contact": {
+        "phone": "+1-201-649-9587",
+        "servicePhone": "800297703"
+    },
+    "birthday": "1980-18-02",
+    "ip": "101.205.168.82",
+    "foo": "bar",
+    "profile": {
+        "about": "Beyond base investment court full sense present. Nor stop team sense us which across.\nSignificant figure reality political half not term. Real analysis operation positive.",
+        "bio": "Over mention from sense coach store. At attack may million its condition hundred spend.\nNote war car cell soon off bag. Prepare take decision. Matter use yard agreement."
+    },
+    "currency": [
+        "BWP",
+        "Botswana pula"
+    ]
+}
