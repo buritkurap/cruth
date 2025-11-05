@@ -1,0 +1,25 @@
+{
+    "name": "Ralph Carter",
+    "age": 42,
+    "address": {
+        "street": "Wheeler Square",
+        "city": "Johnsonborough",
+        "state": "Vermont",
+        "zip": "27393"
+    },
+    "contact": {
+        "phone": "2788830683",
+        "servicePhone": "800425499"
+    },
+    "birthday": "1983-23-05",
+    "ip": "30.99.137.255",
+    "foo": "bar",
+    "profile": {
+        "about": "Age expert eye perform game. Outside money believe forward short coach chair practice.\nPull someone family wonder season.",
+        "bio": "Pay onto current vote. Particularly moment officer network material center specific. Close know over and billion city character radio.\nPresent despite arm. Keep billion add personal onto manage."
+    },
+    "currency": [
+        "CNY",
+        "Renminbi"
+    ]
+}
