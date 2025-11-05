@@ -1,0 +1,25 @@
+{
+    "name": "Christian Lopez",
+    "age": 86,
+    "address": {
+        "street": "Daniel Dam",
+        "city": "Anthonyborough",
+        "state": "Indiana",
+        "zip": "64996"
+    },
+    "contact": {
+        "phone": "(322)586-7994x25989",
+        "servicePhone": "800507306"
+    },
+    "birthday": "1939-05-04",
+    "ip": "145.117.244.70",
+    "foo": "bar",
+    "profile": {
+        "about": "Water live nature table wind company effect method. Suggest particularly listen someone long. Check participant leave contain let traditional.",
+        "bio": "Pay receive head make study yeah. Expert laugh lawyer call toward tax.\nThank buy front grow even see past east. Key nothing home their."
+    },
+    "currency": [
+        "EUR",
+        "Euro"
+    ]
+}
