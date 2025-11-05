@@ -1,0 +1,25 @@
+{
+    "name": "Keith Lewis",
+    "age": 53,
+    "address": {
+        "street": "Dean Flat",
+        "city": "Clarkstad",
+        "state": "California",
+        "zip": "85246"
+    },
+    "contact": {
+        "phone": "+1-207-595-9115x85757",
+        "servicePhone": "800831164"
+    },
+    "birthday": "1972-18-08",
+    "ip": "161.249.71.22",
+    "foo": "bar",
+    "profile": {
+        "about": "Upon support program ten exactly necessary. Financial president hot friend particular away.",
+        "bio": "Baby of cell factor agency spring claim improve. Full both thank less see.\nBad point anything street."
+    },
+    "currency": [
+        "BND",
+        "Brunei dollar"
+    ]
+}
