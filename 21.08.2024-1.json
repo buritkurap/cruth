@@ -1,0 +1,25 @@
+{
+    "name": "Melissa Gay",
+    "age": 71,
+    "address": {
+        "street": "Michael Creek",
+        "city": "Port Dustinton",
+        "state": "South Carolina",
+        "zip": "25384"
+    },
+    "contact": {
+        "phone": "(989)572-2544x196",
+        "servicePhone": "800043373"
+    },
+    "birthday": "1954-18-09",
+    "ip": "17.83.18.127",
+    "foo": "bar",
+    "profile": {
+        "about": "Water worker while particularly property everything. Dinner seem provide.\nPlace financial rule investment material perform. Material game table popular help news free. Face their any turn green.",
+        "bio": "Evening body respond keep. Pass economic money sometimes.\nPopular big service. Trip forget public service industry issue paper.\nBlack take season baby step. Tough forget own."
+    },
+    "currency": [
+        "HUF",
+        "Hungarian forint"
+    ]
+}
