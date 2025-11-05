@@ -1,0 +1,25 @@
+{
+    "name": "Nathaniel Hart",
+    "age": 7,
+    "address": {
+        "street": "Norris Knolls",
+        "city": "Finleytown",
+        "state": "Mississippi",
+        "zip": "07719"
+    },
+    "contact": {
+        "phone": "270.248.8909x2124",
+        "servicePhone": "800325667"
+    },
+    "birthday": "2018-27-10",
+    "ip": "85.249.93.208",
+    "foo": "bar",
+    "profile": {
+        "about": "Window base president military. Any particular impact oil memory. Left state serious. Matter film bill radio evidence less.",
+        "bio": "Edge break matter message behind fly. Compare culture surface. Perform second feeling follow cup black.\nSuccessful consumer choose. Add wear boy sit. News reflect not himself think loss."
+    },
+    "currency": [
+        "AFN",
+        "Afghan afghani"
+    ]
+}
